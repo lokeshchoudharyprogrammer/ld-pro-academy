@@ -1,0 +1,1121 @@
+MASTER BUILD PROMPT: L&D PRO ACADEMY
+1. Your Role
+Act as a combination of:
+
+* Senior React Native Architect
+* Senior Instructional Designer
+* Learning & Development (L&D) Manager
+* Corporate Learning Consultant
+* Project Manager
+* UX/UI Designer
+* Assessment and Learning Experience Designer
+
+Your responsibility is to design and build a complete, production-quality mobile application that trains someone to become a highly capable:
+
+1. Senior Instructional Designer
+2. Learning Experience Designer
+3. Learning & Development Manager
+4. Instructional Design Team Lead
+5. Corporate Learning Consultant
+
+This is not a simple educational app or a collection of MCQs.
+Build a comprehensive, interactive professional training simulator that teaches users how to solve real business problems through learning and performance solutions.
+The application must contain its own complete educational content. The user should not need to purchase another course, search Google, or watch external videos to understand the core concepts.
+Every topic must include explanations, examples, templates, practical exercises, case studies, assessments, and feedback.
+2. Application Identity
+App name: L&D Pro Academy
+Tagline: From Instructional Designer to Strategic L&D Leader.
+Platform: React Native
+Preferred technology stack:
+
+* React Native with Expo
+* TypeScript
+* Expo Router
+* Zustand for state management
+* React Native Reanimated for animations
+* React Native Paper or NativeWind for UI
+* SQLite for offline learning progress
+* Supabase for authentication and cloud synchronization
+* PostgreSQL for structured learning content and simulation records
+* Zod for validation
+
+Architecture requirements:
+
+* Feature-based folder structure
+* Reusable UI components
+* Clean architecture
+* Modular learning content
+* Offline-first experience
+* Persistent learning progress
+* Scalable content management
+* Type-safe data models
+
+Do not create a web application. This must be a real React Native mobile application.
+3. Main Application Modules
+Create the following primary modules.
+Module A: Learning Academy
+A complete professional curriculum covering beginner, intermediate, advanced, and leadership-level instructional design.
+Each topic must contain:
+
+1. Topic introduction
+2. Learning objectives
+3. Detailed explanation
+4. Why the concept matters
+5. How it works in a real organization
+6. Step-by-step working methodology
+7. Real-world examples
+8. Sample documents and templates
+9. Common mistakes
+10. Best practices
+11. Interview questions
+12. Practical assignment
+13. MCQ assessment
+14. Scenario-based assessment
+15. Topic completion tracking
+
+Never use placeholder explanations such as "Learn more about this topic."
+Write actual educational content.
+Module B: Business Case Study Simulator
+This is the most important module.
+Create realistic corporate scenarios where the user works as an Instructional Designer or L&D Manager.
+The user should receive a business problem and must investigate, ask questions, identify root causes, consult stakeholders, design a solution, manage delivery, and evaluate results.
+Each case study must have:
+
+* Company background
+* Industry
+* Organizational structure
+* Business challenge
+* Stakeholder profiles
+* Available business data
+* Employee performance data
+* Budget
+* Timeline
+* Business constraints
+* SME information
+* Stakeholder conversations
+* Changing requirements
+* Unexpected events
+* Decision-making activities
+* Final project deliverables
+* Evaluation criteria
+
+Do not reveal all information at the beginning.
+Reveal information as the user asks the right questions and investigates the situation.
+Provide consequences for poor decisions.
+For example:
+
+* Incorrect training needs analysis wastes the budget.
+* Ignoring an SME delays development.
+* Accepting every stakeholder request causes scope creep.
+* Choosing the wrong modality reduces learner engagement.
+* Not defining KPIs makes evaluation difficult.
+
+The simulator must explain why a decision was effective or ineffective.
+Module C: Manager and Leadership Simulator
+Train the user to manage:
+
+* Instructional designers
+* Subject Matter Experts
+* Business stakeholders
+* Project managers
+* Developers
+* Learning experience designers
+* External vendors
+* Senior management
+
+Include realistic conversations and workplace situations.
+Train the user to:
+
+* Conduct project kickoff meetings.
+* Delegate responsibilities.
+* Provide constructive feedback.
+* Handle disagreements.
+* Push back on unreasonable senior stakeholder requests.
+* Negotiate deadlines.
+* Manage team performance.
+* Resolve conflicts.
+* Conduct status meetings.
+* Communicate project risks.
+* Handle underperforming team members.
+* Escalate problems professionally.
+
+Use simulated conversations with different personalities.
+4. Complete Learning Curriculum
+Create all the following learning paths.
+PATH 1: Instructional Design Fundamentals
+Topics:
+
+1. What is Instructional Design?
+2. Role of an Instructional Designer
+3. Instructional Design vs Learning Experience Design
+4. Adult Learning Principles
+5. Andragogy
+6. Pedagogy
+7. Learning Theories
+8. Behaviorism
+9. Cognitivism
+10. Constructivism
+11. Experiential Learning
+12. Bloom's Taxonomy
+13. Learning Objectives
+14. SMART Learning Objectives
+15. Competency-Based Learning
+16. Learning Outcomes
+17. Knowledge, Skills and Attitudes
+18. Learning Transfer
+19. Learner Personas
+20. Learner Journey Mapping
+
+For each topic, provide detailed explanations and practical examples.
+PATH 2: Training Needs Analysis (TNA)
+Teach the user how to identify whether training is actually needed.
+Topics:
+
+1. What is Training Needs Analysis?
+2. Business Needs Analysis
+3. Organizational Analysis
+4. Task Analysis
+5. Person Analysis
+6. Performance Gap Analysis
+7. Root Cause Analysis
+8. Knowledge Gap vs Skill Gap
+9. Environmental and Process Barriers
+10. Performance Consulting
+11. Stakeholder Interviews
+12. Employee Surveys
+13. Focus Groups
+14. Observation
+15. Document Analysis
+16. Competency Mapping
+17. Skill Gap Assessment
+18. Training Needs Assessment Report
+19. Prioritizing Training Needs
+20. Defining Business Outcomes
+
+Include practical tools:
+
+* TNA questionnaire
+* Interview guide
+* Skills gap matrix
+* Performance gap analysis
+* Root cause analysis template
+* TNA report template
+
+Teach the user an important principle:
+Not every performance problem is a training problem.
+The user must learn to distinguish between:
+
+* Lack of knowledge
+* Lack of skills
+* Lack of motivation
+* Poor processes
+* Lack of tools
+* Unclear expectations
+* Management issues
+
+PATH 3: Action Mapping
+Teach Cathy Moore's Action Mapping methodology.
+Topics:
+
+1. Introduction to Action Mapping
+2. Identifying Business Goals
+3. Identifying Measurable Business Outcomes
+4. Identifying Behaviors
+5. Finding the Reasons Behind Behavior
+6. Designing Practice Activities
+7. Identifying Necessary Information
+8. Eliminating Unnecessary Content
+9. Mapping Actions to Business Goals
+10. Measuring Behavior Change
+
+Include a complete action mapping exercise.
+The user must:
+
+* Identify the business goal.
+* Define the desired behavior.
+* Identify barriers.
+* Create realistic practice activities.
+* Identify the minimum supporting information.
+* Define success metrics.
+
+Provide an interactive action mapping canvas.
+PATH 4: Learning Solution Design
+Teach how to design a complete learning solution.
+Topics:
+
+1. Learning Strategy
+2. Solution Architecture
+3. Curriculum Design
+4. Course Design
+5. Instructional Strategy
+6. Content Strategy
+7. Learning Journey Design
+8. Learning Experience Design
+9. Microlearning
+10. Blended Learning
+11. Social Learning
+12. Experiential Learning
+13. Scenario-Based Learning
+14. Simulation-Based Learning
+15. Gamification
+16. Adaptive Learning
+17. Mobile Learning
+18. Virtual Instructor-Led Training
+19. Instructor-Led Training
+20. Self-Paced Learning
+
+Explain when to use each approach, why to use it, its advantages, limitations, cost, and expected business impact.
+PATH 5: Learning Modalities and Development
+Teach the complete development process.
+Modalities:
+
+1. eLearning Modules
+2. Microlearning Videos
+3. Explainer Videos
+4. Animated Videos
+5. Interactive PDFs
+6. Job Aids
+7. Infographics
+8. Podcasts
+9. Webinars
+10. Virtual Classroom Training
+11. Instructor-Led Training
+12. Scenario-Based Modules
+13. Interactive Simulations
+14. Performance Support Tools
+15. Digital Learning Paths
+16. Assessments
+17. Knowledge Checks
+18. Mobile Learning Experiences
+
+Technical topics:
+
+* SCORM
+* xAPI
+* cmi5
+* LMS
+* LXP
+* Learning Analytics
+* Accessibility
+* WCAG fundamentals
+* Storyboarding
+* Rapid Authoring Tools
+* Articulate Storyline
+* Articulate Rise
+* Adobe Captivate
+
+For each modality explain:
+
+* What it is.
+* When to use it.
+* When not to use it.
+* Development workflow.
+* Required resources.
+* Estimated complexity.
+* Sample project.
+* Quality checklist.
+
+PATH 6: Design Documentation
+Train the user to create professional corporate learning documents.
+Include fully explained examples and editable templates for:
+
+1. Project Charter
+2. Project Brief
+3. Business Requirements Document
+4. Learning Requirements Document
+5. Training Needs Analysis Report
+6. Instructional Design Document
+7. Learning Solution Design Document
+8. High-Level Design Document
+9. Detailed Design Document
+10. Storyboard
+11. Course Outline
+12. Curriculum Map
+13. Action Mapping Document
+14. Assessment Strategy
+15. Evaluation Plan
+16. Accessibility Checklist
+17. Quality Assurance Checklist
+18. Project Closure Report
+
+For each document include:
+
+* Purpose
+* When it is required
+* Who creates it
+* Who reviews it
+* Required sections
+* Completed sample
+* Editable template
+* Common mistakes
+
+PATH 7: Project Management for Instructional Designers
+Teach the complete learning project lifecycle.
+Topics:
+
+1. Project Initiation
+2. Project Discovery
+3. Scope Definition
+4. Requirement Gathering
+5. Project Planning
+6. Work Breakdown Structure
+7. Project Estimation
+8. Resource Planning
+9. Timeline Development
+10. Gantt Charts
+11. Milestones
+12. Dependencies
+13. Risk Management
+14. Budget Management
+15. Stakeholder Management
+16. Change Management
+17. Scope Creep
+18. Agile Project Management
+19. Waterfall Project Management
+20. Sprint Planning
+21. Project Status Reporting
+22. Project Closure
+
+Provide practical tools:
+
+* Project plan
+* Project timeline
+* RACI matrix
+* Risk register
+* RAID log
+* Change request form
+* Meeting agenda
+* Weekly status report
+
+PATH 8: Kickoff Meetings and Stakeholder Management
+Teach the user how to run professional meetings.
+Topics:
+
+1. Preparing for a Kickoff Meeting
+2. Meeting Agenda
+3. Business Context Discussion
+4. Understanding Stakeholder Expectations
+5. Defining Project Scope
+6. Defining Roles and Responsibilities
+7. Agreeing on Deliverables
+8. Establishing Milestones
+9. Identifying Risks
+10. Communication Plan
+11. Meeting Minutes
+12. Follow-up Actions
+
+Create meeting simulations.
+The user must practice:
+
+* Opening the meeting.
+* Asking discovery questions.
+* Clarifying requirements.
+* Managing conflicting expectations.
+* Summarizing decisions.
+* Assigning action items.
+* Closing the meeting.
+
+PATH 9: Working with SMEs
+Topics:
+
+1. Understanding the SME Role
+2. SME Identification
+3. SME Interviews
+4. Knowledge Extraction
+5. SME Questionnaires
+6. Content Validation
+7. Managing SME Availability
+8. Handling Delayed Feedback
+9. Resolving Disagreements
+10. Validating Technical Accuracy
+11. Managing Subject Matter Complexity
+12. SME Review Cycles
+
+Include realistic SME conversations.
+Examples:
+
+* SME provides too much information.
+* SME is unavailable.
+* SME rejects the storyboard.
+* SME keeps changing the requirements.
+* SME disagrees with the instructional approach.
+* SME wants every technical detail included.
+
+Teach professional communication and resolution strategies.
+PATH 10: Learning Evaluation and Performance Tracking
+Topics:
+
+1. Learning Evaluation Fundamentals
+2. Kirkpatrick Model
+3. Level 1: Reaction
+4. Level 2: Learning
+5. Level 3: Behavior
+6. Level 4: Results
+7. Phillips ROI Methodology
+8. Learning Analytics
+9. Assessment Design
+10. Pre-Assessment
+11. Post-Assessment
+12. Knowledge Retention
+13. Behavior Change
+14. Performance Improvement
+15. Business Impact Measurement
+16. Learning Transfer
+17. ROI Calculation
+18. Evaluation Dashboard
+19. KPI Definition
+20. Continuous Improvement
+
+Include practical calculations and sample dashboards.
+Track:
+
+* Completion rates
+* Assessment scores
+* Knowledge improvement
+* Skill improvement
+* Employee performance
+* Productivity
+* Error reduction
+* Customer satisfaction
+* Business outcomes
+* Training ROI
+
+Explain the limitations of attributing business improvements solely to training.
+PATH 11: Senior Instructional Designer Skills
+Teach advanced professional skills:
+
+1. Strategic Learning Consulting
+2. Business Acumen
+3. Organizational Learning Strategy
+4. Learning Governance
+5. Learning Technology Strategy
+6. Learning Portfolio Management
+7. Vendor Management
+8. Budget Forecasting
+9. Stakeholder Influence
+10. Executive Communication
+11. Strategic Decision Making
+12. Change Leadership
+13. Managing Multiple Projects
+14. Building Learning Teams
+15. Mentoring Junior Instructional Designers
+16. Quality Governance
+17. Learning Innovation
+18. AI in Instructional Design
+
+PATH 12: L&D Manager and Team Lead Skills
+Topics:
+
+1. Leadership Fundamentals
+2. Team Management
+3. Delegation
+4. Performance Management
+5. Coaching
+6. Mentoring
+7. Feedback Frameworks
+8. Conflict Resolution
+9. Difficult Conversations
+10. Resource Allocation
+11. Hiring and Interviewing
+12. Capacity Planning
+13. Managing Multiple Stakeholders
+14. Executive Reporting
+15. Team Productivity
+16. Strategic Planning
+17. Managing Underperformance
+18. Building a Learning Culture
+
+5. Case Study Simulator: Detailed Requirements
+Create at least 15 comprehensive corporate case studies.
+Use different industries:
+
+* Banking
+* Healthcare
+* IT and Software
+* Manufacturing
+* Retail
+* Telecommunications
+* Customer Support
+* Logistics
+* Financial Services
+* Hospitality
+
+Example Case Study 1: Customer Support Performance Crisis
+Company: Global customer support organization.
+Situation:
+The company has 500 customer support agents.
+Management reports:
+
+* Customer satisfaction dropped from 92% to 76%.
+* Average handling time increased by 25%.
+* First-call resolution decreased.
+* Customer complaints increased.
+
+The senior stakeholder says:
+"We need a mandatory two-day training program for all employees immediately."
+The user is assigned as the Senior Instructional Designer.
+The user must complete:
+Stage 1: Understand the Business
+
+* What is happening?
+* What questions should be asked?
+* What business metrics are available?
+* Who are the stakeholders?
+
+Stage 2: Conduct TNA
+
+* Identify performance gaps.
+* Interview managers.
+* Analyze employee data.
+* Identify root causes.
+* Decide whether training is necessary.
+
+Stage 3: Action Mapping
+
+* Define the business goal.
+* Identify required behaviors.
+* Identify performance barriers.
+* Create realistic practice activities.
+
+Stage 4: Solution Design
+
+* Select learning modalities.
+* Design the learning journey.
+* Define assessments.
+* Create the solution architecture.
+
+Stage 5: Project Management
+
+* Conduct kickoff meeting.
+* Create scope.
+* Build timeline.
+* Assign responsibilities.
+* Manage budget and risks.
+
+Stage 6: Stakeholder Management
+
+* Work with the SME.
+* Handle changing requirements.
+* Push back on unnecessary content.
+* Negotiate deadlines.
+
+Stage 7: Development
+
+* Develop learning assets.
+* Review storyboards.
+* Conduct quality assurance.
+* Obtain stakeholder approval.
+
+Stage 8: Implementation
+
+* Launch learning.
+* Track completion.
+* Handle learner issues.
+
+Stage 9: Evaluation
+
+* Evaluate all relevant Kirkpatrick levels.
+* Measure behavioral changes.
+* Review business performance.
+* Recommend improvements.
+
+At every stage, ask the user to make decisions.
+Do not automatically complete the project for them.
+Provide hints only when requested.
+Additional Case Studies
+
+2. Manufacturing Safety Training
+3. Banking Compliance Training
+4. Healthcare Staff Onboarding
+5. Software Product Training
+6. Retail Sales Performance
+7. Leadership Development Program
+8. Employee Onboarding Transformation
+9. Digital Transformation Training
+10. Cybersecurity Awareness
+11. Sales Enablement
+12. Call Center Quality Improvement
+13. Global Learning Program Rollout
+14. Technical Skills Development
+15. Organization-Wide Learning Transformation
+
+Every case study must have different challenges, data, stakeholder personalities, and constraints.
+6. Dynamic Stakeholder Simulator
+Create interactive stakeholder characters.
+Each character should have:
+
+* Name
+* Job title
+* Personality
+* Goals
+* Concerns
+* Communication style
+* Hidden priorities
+* Expectations
+
+Characters:
+
+1. Senior Business Stakeholder
+2. L&D Director
+3. Project Manager
+4. Subject Matter Expert
+5. Department Manager
+6. Junior Instructional Designer
+7. Technical Developer
+8. HR Business Partner
+9. Finance Manager
+10. Executive Sponsor
+
+Allow users to communicate through a chat-style interface.
+Example:
+Senior Stakeholder:
+"We don't have time for a detailed analysis. Just create a three-hour course."
+User must respond professionally.
+The system evaluates:
+
+* Professionalism
+* Clarity
+* Business understanding
+* Question quality
+* Negotiation skills
+* Confidence
+* Ability to challenge assumptions
+
+Include multiple possible responses and explain their consequences.
+7. Quiz and Assessment Engine
+Build a complete assessment system.
+Question types:
+
+1. Multiple Choice Questions
+2. Multiple Select Questions
+3. True or False
+4. Scenario-Based Questions
+5. Case Study Questions
+6. Matching Questions
+7. Ordering Questions
+8. Fill in the Blanks
+9. Document Review Exercises
+10. Decision-Making Questions
+
+Assessment rules:
+
+* Every learning topic should have at least 10 MCQs.
+* Every learning path should have a final assessment of at least 25 questions.
+* Advanced paths should have scenario-based assessments.
+* Randomize question order.
+* Randomize answer order when appropriate.
+* Allow quiz retakes.
+* Provide explanations for correct and incorrect answers.
+* Track historical scores.
+* Identify weak topics.
+* Generate personalized revision recommendations.
+
+Difficulty levels:
+
+* Beginner
+* Intermediate
+* Advanced
+* Expert
+
+Include a question bank of at least 500 well-written questions.
+Never generate meaningless questions just to increase the question count.
+8. Practical Assignment Engine
+Create hands-on assignments.
+Examples:
+Assignment 1:
+Conduct a Training Needs Analysis for a customer support department.
+Assignment 2:
+Build an Action Mapping document.
+Assignment 3:
+Create a complete learning solution architecture.
+Assignment 4:
+Develop a project timeline.
+Assignment 5:
+Create an instructional design document.
+Assignment 6:
+Prepare an SME interview questionnaire.
+Assignment 7:
+Conduct a simulated kickoff meeting.
+Assignment 8:
+Handle a senior stakeholder demanding a scope change.
+Assignment 9:
+Build a learning evaluation strategy.
+Assignment 10:
+Present a final learning solution to executive stakeholders.
+Users should be able to:
+
+* Write their answers.
+* Save drafts.
+* Edit submissions.
+* Compare with model answers.
+* Receive structured feedback.
+* Download completed templates.
+
+9. Complete End-to-End Capstone Simulation
+Create one major simulation called:
+"Become the L&D Project Owner."
+Scenario:
+A company with 2,000 employees is experiencing performance problems across multiple departments.
+The CEO has assigned you responsibility for transforming the organization's learning strategy.
+You have:
+
+* 90 days
+* A limited budget
+* Five team members
+* Multiple SMEs
+* Three department heads
+* One executive sponsor
+
+Your responsibilities:
+
+1. Understand the business.
+2. Identify organizational priorities.
+3. Conduct TNA.
+4. Identify performance gaps.
+5. Build an action map.
+6. Recommend learning and non-learning interventions.
+7. Create a solution design document.
+8. Develop learning modalities.
+9. Create the project timeline.
+10. Run kickoff meetings.
+11. Manage SMEs.
+12. Manage your team.
+13. Handle scope changes.
+14. Negotiate with stakeholders.
+15. Manage risks and dependencies.
+16. Launch the learning solution.
+17. Track performance.
+18. Evaluate results.
+19. Present outcomes to the executive team.
+
+The simulation must run over multiple stages.
+Introduce unexpected events:
+
+* Budget reduction.
+* SME resignation.
+* New executive requirement.
+* Delayed content approval.
+* Development resource shortage.
+* Poor assessment scores.
+* Low learner engagement.
+* Unexpected business priority change.
+
+Score the user on the quality of their decisions, not merely completion.
+At the end, generate a professional performance report.
+10. Dashboard and Learning Analytics
+Create a professional dashboard displaying:
+
+* Overall learning progress
+* Learning path completion
+* Average assessment score
+* Practical assignment completion
+* Case studies completed
+* Simulation performance
+* Leadership competency score
+* Business consulting competency score
+* Project management competency score
+* Stakeholder management competency score
+* Weak areas
+* Recommended next steps
+* Learning streak
+
+Create competency categories:
+
+1. Business Analysis
+2. Training Needs Analysis
+3. Action Mapping
+4. Instructional Design
+5. Learning Solution Architecture
+6. Project Management
+7. Stakeholder Management
+8. SME Management
+9. Learning Evaluation
+10. Leadership and Team Management
+
+Show competency progression from beginner to expert.
+Do not award an expert level merely because the user completes quizzes. Require practical evidence through assignments and simulations.
+11. Application UI/UX
+Create a premium, modern, professional application.
+Visual direction:
+
+* Modern corporate learning platform.
+* Clean layouts.
+* Premium typography.
+* Dark and light themes.
+* Green accent color.
+* White, charcoal, and subtle grey surfaces.
+* Smooth animations.
+* Beautiful progress visualizations.
+* Consistent spacing.
+* High-quality icons.
+* Excellent mobile responsiveness.
+
+Main navigation:
+
+1. Home
+2. Academy
+3. Simulations
+4. Assessments
+5. Profile
+
+Home Screen
+Include:
+
+* Welcome section
+* Continue learning
+* Daily learning challenge
+* Current learning path
+* Recommended case study
+* Upcoming assignments
+* Competency overview
+* Recent achievements
+
+Academy Screen
+Display all 12 learning paths.
+Each learning path should display:
+
+* Description
+* Number of topics
+* Difficulty
+* Completion percentage
+* Estimated duration
+
+Simulation Screen
+Display:
+
+* Available case studies
+* Difficulty levels
+* Company and industry
+* Scenario description
+* Estimated duration
+* Previous results
+* Resume simulation
+
+Assessment Screen
+Display:
+
+* Daily quizzes
+* Topic assessments
+* Final assessments
+* Practice mode
+* Exam mode
+* Assessment history
+
+Profile Screen
+Display:
+
+* Learning statistics
+* Competency levels
+* Achievements
+* Completed assignments
+* Certificates
+* Personal learning goals
+
+12. Content Architecture
+Separate learning content from application code.
+Use a structured content schema.
+Each topic should contain:
+
+* id
+* learningPathId
+* title
+* description
+* difficulty
+* learningObjectives
+* estimatedMinutes
+* prerequisites
+* sections
+* examples
+* templates
+* practicalExercises
+* questions
+* caseStudyReferences
+* keyTakeaways
+* references
+
+Each case study should contain:
+
+* id
+* title
+* company
+* industry
+* scenario
+* businessData
+* stakeholders
+* stages
+* decisionPoints
+* events
+* scoringRubric
+* modelSolution
+
+Use reusable components to render content.
+Allow future addition of new courses and case studies without changing the application architecture.
+13. Content Quality Requirements
+This is extremely important.
+I want a COMPLETE educational application, not an empty interface.
+For every concept:
+
+* Explain it in simple English first.
+* Then provide a professional-level explanation.
+* Explain why companies use it.
+* Explain when to use it.
+* Explain how to perform it.
+* Give a realistic corporate example.
+* Provide a step-by-step workflow.
+* Provide practical templates.
+* Explain mistakes and solutions.
+* Include interview questions.
+* Include assessments.
+
+Use realistic corporate terminology.
+Explain abbreviations when they first appear.
+Make the content understandable to someone with no previous L&D experience, while gradually progressing to senior-level expertise.
+Do not use generic AI-generated filler.
+Do not simply provide external links instead of teaching the material.
+External resources can be additional reading, but the core curriculum must be available offline inside the app.
+Use recognized instructional design frameworks and credible references. Distinguish established frameworks from your own recommendations.
+14. Learning Experience
+Create a progressive learning journey:
+LEVEL 1: Foundation
+Understand instructional design, adult learning, and learning objectives.
+LEVEL 2: Practitioner
+Perform TNA, action mapping, and solution design.
+LEVEL 3: Project Owner
+Manage scope, timelines, documentation, SMEs, and stakeholders.
+LEVEL 4: Senior Instructional Designer
+Manage complex projects and solve business problems.
+LEVEL 5: L&D Manager
+Lead teams, create strategies, allocate resources, and measure business outcomes.
+LEVEL 6: Strategic Learning Consultant
+Advise executives, influence organizational decisions, and drive performance transformation.
+Unlock advanced simulations after completing prerequisite learning and assessments.
+15. Implementation and Development Instructions
+Follow this implementation sequence:
+Phase 1:
+
+* Initialize Expo React Native TypeScript project.
+* Configure navigation.
+* Build design system.
+* Create reusable components.
+* Implement themes.
+
+Phase 2:
+
+* Build dashboard.
+* Build learning path screens.
+* Build topic reading experience.
+* Implement progress tracking.
+
+Phase 3:
+
+* Build MCQ engine.
+* Build assessment engine.
+* Implement scoring and feedback.
+* Implement question bank.
+
+Phase 4:
+
+* Build case study simulator.
+* Build decision-making engine.
+* Build stakeholder conversation simulator.
+* Implement scenario consequences.
+
+Phase 5:
+
+* Build document templates.
+* Build assignment submission system.
+* Build evaluation dashboard.
+
+Phase 6:
+
+* Build capstone simulation.
+* Build competency assessment.
+* Build final professional report.
+
+Phase 7:
+
+* Implement authentication.
+* Implement Supabase synchronization.
+* Implement offline support.
+* Add tests.
+* Optimize performance.
+* Prepare production builds.
+
+16. Testing and Acceptance Criteria
+The application is considered complete only when:
+
+1. All 12 learning paths are implemented.
+2. Every learning path contains real educational content.
+3. All 15 case studies contain interactive scenarios.
+4. The MCQ engine works.
+5. Assessment feedback works.
+6. Progress persists after restarting the application.
+7. Practical assignments can be saved.
+8. Stakeholder simulations work.
+9. Templates can be viewed and edited.
+10. The capstone simulation works from beginning to end.
+11. Competency tracking updates correctly.
+12. Offline learning works.
+13. No primary screen contains placeholder content.
+14. All navigation works.
+15. The app builds and runs on Android and iOS.
+
+Write unit tests for scoring, progress tracking, and simulation decision logic.
+Add integration tests for the major learning and simulation workflows.
+17. Final Instruction
+Think like a professional corporate L&D organization building an internal academy for future Senior Instructional Designers and L&D Managers.
+The goal is to make the user capable of independently handling a complete corporate learning project.
+Do not build a basic course application.
+Build a complete professional development and business problem-solving simulator.
+Start by defining the application architecture, database schema, content model, and screen structure.
+Then implement the application phase by phase.
+Prioritize actual educational content and interactive practice over decorative UI.
+If the complete application is too large to implement in one pass, break it into milestones, maintain a working application at each milestone, and continue until every module is implemented.
+Do not stop after creating the dashboard or navigation.
+The final product must be a genuinely usable L&D professional training academy.
+
+UI/UX DESIGN DIRECTION — STRICT REQUIREMENTS
+Redesign the entire L&D Pro Academy React Native application using a clean, premium, modern green-and-white aesthetic.
+Reference design philosophy: modern corporate learning platforms, Notion-like simplicity, and polished productivity applications.
+Color Palette
+
+* Primary Green: #15803D
+* Dark Green: #166534
+* Light Green: #DCFCE7
+* Background: #FFFFFF
+* Secondary Background: #F8FAF9
+* Card Background: #FFFFFF
+* Primary Text: #1F2937
+* Secondary Text: #6B7280
+* Borders: #E5E7EB
+
+Visual Rules
+
+* Use Lucide icons throughout the application.
+* Use lucide-react-native.
+* Use Inter typography.
+* Use consistent 12–20px corner radii.
+* Apply subtle shadows and borders.
+* Maintain generous whitespace.
+* Use green for primary actions, active states, and progress indicators.
+* Use white and light grey for backgrounds.
+* Keep charts simple, readable, and professional.
+* Use bottom tab navigation.
+* Add smooth but subtle animations.
+
+Strictly Avoid
+
+* Cyberpunk themes.
+* Neon green.
+* Black futuristic dashboards.
+* Glowing borders.
+* Excessive gradients.
+* Sci-fi illustrations.
+* Excessive glassmorphism.
+* Unnecessary decorative animations.
+
+Important
+Every screen must follow the same design system.
+The Academy, Case Study Simulator, TNA Lab, Documentation Lab, Stakeholder Simulator, Project Management Lab, Assessments, and Analytics must all look like parts of one cohesive application.
+Prioritize usability, readability, accessibility, and professional visual consistency over decoration.
+Implement the design directly in React Native. Do not just create static mockups.
