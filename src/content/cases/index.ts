@@ -4,8 +4,11 @@ import { manufacturingSafetyCase } from './manufacturingSafety';
 import { bankingComplianceCase } from './bankingCompliance';
 import { healthcareOnboardingCase } from './healthcareOnboarding';
 import { softwareTrainingCase } from './softwareTraining';
+import { retailSalesCase } from './retailSales';
+import { leadershipProgramCase } from './leadershipProgram';
+import { onboardingTransformationCase } from './onboardingTransformation';
 
-export const CASES: CaseInput[] = [customerSupportCase, manufacturingSafetyCase, bankingComplianceCase, healthcareOnboardingCase, softwareTrainingCase];
+export const CASES: CaseInput[] = [customerSupportCase, manufacturingSafetyCase, bankingComplianceCase, healthcareOnboardingCase, softwareTrainingCase, retailSalesCase, leadershipProgramCase, onboardingTransformationCase];
 
 /** All 15 planned case studies. Entries with a caseId are fully interactive. */
 export const CASE_CATALOGUE: CaseCatalogueEntry[] = [
@@ -14,9 +17,9 @@ export const CASE_CATALOGUE: CaseCatalogueEntry[] = [
   { number: 3, title: 'Banking Compliance Training', industry: 'Banking', difficulty: 'advanced', teaser: 'A regulator found AML (Anti-Money Laundering) escalation failures despite 98% course completion.', caseId: 'cs-banking-compliance' },
   { number: 4, title: 'Healthcare Staff Onboarding', industry: 'Healthcare', difficulty: 'intermediate', teaser: 'New nurses take 14 weeks to work independently; agency costs are rising.', caseId: 'cs-healthcare-onboarding' },
   { number: 5, title: 'Software Product Training', industry: 'IT & Software', difficulty: 'intermediate', teaser: 'Customers churn because they never adopt the product\'s key features.', caseId: 'cs-software-training' },
-  { number: 6, title: 'Retail Sales Performance', industry: 'Retail', difficulty: 'beginner', teaser: 'Conversion rates vary 3× between stores selling the same products.' },
-  { number: 7, title: 'Leadership Development Program', industry: 'Financial Services', difficulty: 'advanced', teaser: 'Engagement surveys point to first-line managers; the CEO wants a leadership academy.' },
-  { number: 8, title: 'Employee Onboarding Transformation', industry: 'Logistics', difficulty: 'intermediate', teaser: '30% of new hires leave in their first 90 days.' },
+  { number: 6, title: 'Retail Sales Performance', industry: 'Retail', difficulty: 'beginner', teaser: 'Conversion rates vary 3× between stores selling the same products.', caseId: 'cs-retail-sales' },
+  { number: 7, title: 'Leadership Development Program', industry: 'Financial Services', difficulty: 'advanced', teaser: 'Engagement surveys point to first-line managers; the CEO wants a leadership academy.', caseId: 'cs-leadership-program' },
+  { number: 8, title: 'Employee Onboarding Transformation', industry: 'Logistics', difficulty: 'intermediate', teaser: '30% of new hires leave in their first 90 days.', caseId: 'cs-onboarding-transformation' },
   { number: 9, title: 'Digital Transformation Training', industry: 'Telecommunications', difficulty: 'advanced', teaser: 'A new CRM went live; adoption is 40% and workarounds are everywhere.' },
   { number: 10, title: 'Cybersecurity Awareness', industry: 'Financial Services', difficulty: 'intermediate', teaser: 'Phishing click rates remain at 18% after annual training.' },
   { number: 11, title: 'Sales Enablement', industry: 'IT & Software', difficulty: 'advanced', teaser: 'A new enterprise product launches in 8 weeks; reps cannot articulate its value.' },
