@@ -12,6 +12,8 @@ import {
   getTemplate,
   getTopic,
   paths,
+  pathFinalPool,
+  PATH_FINAL_MIN,
   questionBank,
   templates,
   topics,
@@ -104,5 +106,17 @@ describe('content integrity', () => {
     const s = contentStats();
     expect(s.paths).toBe(12);
     expect(s.questions).toBe(questionBank.length);
+  });
+});
+
+describe('question bank coverage', () => {
+  it('every path has a final-assessment pool large enough for the final exam', () => {
+    for (const p of paths) expect(pathFinalPool(p.id).length).toBeGreaterThanOrEqual(PATH_FINAL_MIN);
+  });
+  it('mixes all difficulties and question types', () => {
+    const types = new Set(questionBank.map((q) => q.type));
+    for (const t of ['single', 'multi', 'truefalse', 'ordering', 'matching', 'fill', 'scenario', 'decision', 'document-review', 'case']) expect(types.has(t as any)).toBe(true);
+    const diffs = new Set(questionBank.map((q) => q.difficulty));
+    for (const d of ['beginner', 'intermediate', 'advanced']) expect(diffs.has(d as any)).toBe(true);
   });
 });
