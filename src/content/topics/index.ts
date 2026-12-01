@@ -22,8 +22,40 @@ import { evRoi } from './p10/ev-roi';
 import { srConsulting } from './p11/sr-consulting';
 import { ldDelegation } from './p12/ld-delegation';
 import { ldFeedback } from './p12/ld-feedback';
+import { roleOfId } from './p1/role-of-id';
+import { idVsLxd } from './p1/id-vs-lxd';
+import { andragogy } from './p1/andragogy';
+import { pedagogy } from './p1/pedagogy';
+import { learningTheories } from './p1/learning-theories';
+import { behaviorism } from './p1/behaviorism';
+import { cognitivism } from './p1/cognitivism';
+import { constructivism } from './p1/constructivism';
+import { experientialLearning } from './p1/experiential-learning';
+import { learningObjectives } from './p1/learning-objectives';
+import { competencyBased } from './p1/competency-based';
+import { learningOutcomes } from './p1/learning-outcomes';
+import { ksa } from './p1/ksa';
+import { learningTransfer } from './p1/learning-transfer';
+import { learnerPersonas } from './p1/learner-personas';
+import { journeyMapping } from './p1/journey-mapping';
 
 export const TOPICS: TopicInput[] = [
+  journeyMapping,
+  learnerPersonas,
+  learningTransfer,
+  ksa,
+  learningOutcomes,
+  competencyBased,
+  learningObjectives,
+  experientialLearning,
+  constructivism,
+  cognitivism,
+  behaviorism,
+  learningTheories,
+  pedagogy,
+  andragogy,
+  idVsLxd,
+  roleOfId,
   whatIsId,
   adultLearning,
   blooms,
