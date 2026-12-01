@@ -1,16 +1,13 @@
 import React, { useEffect, useState } from 'react';
-import { TextInput } from 'react-native';
 import { Stack as RouterStack } from 'expo-router';
 import { CloudDownload, CloudUpload, LogOut } from 'lucide-react-native';
-import { Button, Callout, Card, Stack, Text } from '@/components/ui';
+import { Button, Callout, Card, Input, Stack, Text } from '@/components/ui';
 import { Screen } from '@/components/ui';
 import { currentUserEmail, isCloudConfigured, pullProgress, pushProgress, signIn, signOut, signUp } from '@/services/supabase';
 import { useProgressStore } from '@/store/progressStore';
-import { useTheme } from '@/theme/ThemeProvider';
-import { fonts, radius, spacing } from '@/theme/tokens';
+import { spacing } from '@/theme/tokens';
 
 export default function AccountScreen() {
-  const { colors } = useTheme();
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [user, setUser] = useState<string | null>(null);
@@ -39,7 +36,6 @@ export default function AccountScreen() {
     return JSON.parse(JSON.stringify(rest));
   };
 
-  const input = { borderWidth: 1, borderColor: colors.border, borderRadius: radius.sm, padding: spacing.md, color: colors.text, fontFamily: fonts.regular, backgroundColor: colors.card } as const;
 
   return (
     <Screen edges={[]}>
@@ -71,8 +67,8 @@ export default function AccountScreen() {
         <Card>
           <Stack gap={spacing.md}>
             <Text variant="subheading">Sign in to sync across devices</Text>
-            <TextInput accessibilityLabel="Email" value={email} onChangeText={setEmail} autoCapitalize="none" keyboardType="email-address" placeholder="Email" placeholderTextColor={colors.textMuted} style={input} />
-            <TextInput accessibilityLabel="Password" value={password} onChangeText={setPassword} secureTextEntry placeholder="Password" placeholderTextColor={colors.textMuted} style={input} />
+            <Input accessibilityLabel="Email" value={email} onChangeText={setEmail} autoCapitalize="none" keyboardType="email-address" placeholder="Email" />
+            <Input accessibilityLabel="Password" value={password} onChangeText={setPassword} secureTextEntry placeholder="Password" />
             <Button label="Sign in" disabled={busy || !email || !password} onPress={() => run(async () => { await signIn(email, password); setUser(await currentUserEmail()); }, 'Signed in.')} />
             <Button label="Create account" variant="secondary" disabled={busy || !email || password.length < 8} onPress={() => run(() => signUp(email, password), 'Account created — check your email to confirm.')} />
           </Stack>

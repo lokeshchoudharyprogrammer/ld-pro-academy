@@ -35,7 +35,13 @@ import { CAPSTONE } from './capstone';
 import { PATH_FINAL_QUESTIONS } from './questions/pathFinals';
 
 export const paths: LearningPath[] = z.array(pathSchema).parse(PATHS);
-export const topics: Topic[] = z.array(topicSchema).parse(TOPICS);
+/** Curriculum order: path number, then position in the path outline. Registration order in TOPICS does not matter. */
+const outlinePosition = new Map<string, number>();
+for (const p of paths) p.outline.forEach((o, i) => o.topicId && outlinePosition.set(o.topicId, p.number * 1000 + i));
+export const topics: Topic[] = z
+  .array(topicSchema)
+  .parse(TOPICS)
+  .sort((a, b) => (outlinePosition.get(a.id) ?? Number.MAX_SAFE_INTEGER) - (outlinePosition.get(b.id) ?? Number.MAX_SAFE_INTEGER));
 export const caseStudies: CaseStudy[] = z.array(caseStudySchema).parse(CASES);
 export const capstone: CaseStudy = caseStudySchema.parse(CAPSTONE);
 export const conversations: Conversation[] = z.array(conversationSchema).parse(CONVERSATIONS);

@@ -10,6 +10,7 @@ import { buildQuiz, gradeQuestion, PASS_MARK, scoreQuiz, type Answer, type QuizI
 import { dayKey, type QuizKind } from '@/engine/progress';
 import { hashString } from '@/engine/random';
 import { useProgressStore } from '@/store/progressStore';
+import { useTheme } from '@/theme/ThemeProvider';
 import { spacing } from '@/theme/tokens';
 
 interface QuizSpec {
@@ -45,6 +46,7 @@ function resolveSpec(key: string, wrongIds: string[]): QuizSpec | null {
 }
 
 export default function QuizScreen() {
+  const { colors } = useTheme();
   const { key } = useLocalSearchParams<{ key: string }>();
   const attempts = useProgressStore((s) => s.quizAttempts);
   const recordQuiz = useProgressStore((s) => s.recordQuiz);
@@ -108,7 +110,7 @@ export default function QuizScreen() {
       <Screen edges={[]}>
         <RouterStack.Screen options={{ title: spec.title }} />
         <Card style={{ alignItems: 'center', gap: spacing.sm, paddingVertical: spacing.xxl }}>
-          <Award size={40} color={passed ? '#15803D' : '#B45309'} />
+          <Award size={40} color={passed ? colors.primary : colors.warning} />
           <Text variant="display">{result.percent}%</Text>
           <Text tone="muted">{result.correct} of {result.total} fully correct</Text>
           <Callout tone={passed ? 'success' : 'warning'}>

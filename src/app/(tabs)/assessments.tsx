@@ -2,7 +2,7 @@ import React from 'react';
 import { View } from 'react-native';
 import { router } from 'expo-router';
 import { Calendar, ClipboardList, GraduationCap, Repeat, Timer } from 'lucide-react-native';
-import { Button, Card, Chip, EmptyState, IconBadge, Row, Screen, SectionHeader, Stack, Text } from '@/components/ui';
+import { Button, Card, Chip, EmptyState, Grid, IconBadge, PageHeader, Row, Screen, SectionHeader, Stack, Text } from '@/components/ui';
 import { PATH_FINAL_MIN, getPath, getTopic, pathFinalPool, paths, questionBank, topics } from '@/content/registry';
 import { useLearner } from '@/features/useLearner';
 import { spacing } from '@/theme/tokens';
@@ -17,27 +17,26 @@ export default function AssessmentsScreen() {
   const go = (key: string) => router.push({ pathname: '/quiz/[key]', params: { key } });
 
   return (
-    <Screen>
-      <View>
-        <Text variant="title">Assessments</Text>
-        <Text tone="muted">{questionBank.length} questions across 10 question types. Average score: {l.avgScore ?? '—'}{l.avgScore !== null ? '%' : ''}</Text>
-      </View>
+    <Screen width="wide">
+      <PageHeader title="Assessments" subtitle={`${questionBank.length} questions across 10 question types. Average score: ${l.avgScore ?? '—'}${l.avgScore !== null ? '%' : ''}`} />
 
-      <Card onPress={() => go('daily')}>
-        <Row><IconBadge icon={Calendar} /><View style={{ flex: 1 }}><Text variant="subheading">Daily quiz</Text><Text variant="bodySmall" tone="muted">One question a day keeps knowledge fresh.</Text></View></Row>
-      </Card>
-      <Row gap={spacing.sm}>
-        <Card style={{ flex: 1 }} onPress={() => go('practice')}>
+      <Grid columns={{ compact: 1, medium: 3, expanded: 3 }}>
+        <Card onPress={() => go('daily')}>
+          <IconBadge icon={Calendar} size={36} />
+          <Text variant="subheading" style={{ marginTop: 8 }}>Daily quiz</Text>
+          <Text variant="bodySmall" tone="muted">One question a day keeps knowledge fresh.</Text>
+        </Card>
+        <Card onPress={() => go('practice')}>
           <IconBadge icon={Repeat} size={36} />
           <Text variant="subheading" style={{ marginTop: 8 }}>Practice mode</Text>
           <Text variant="bodySmall" tone="muted">10 random questions, instant feedback.</Text>
         </Card>
-        <Card style={{ flex: 1 }} onPress={() => go('exam')}>
+        <Card onPress={() => go('exam')}>
           <IconBadge icon={Timer} size={36} tone="warning" />
           <Text variant="subheading" style={{ marginTop: 8 }}>Exam mode</Text>
           <Text variant="bodySmall" tone="muted">20 questions, feedback at the end.</Text>
         </Card>
-      </Row>
+      </Grid>
       {hasWrong ? <Button label="Revise questions I got wrong" variant="secondary" icon={Repeat} onPress={() => go('revision')} /> : null}
 
       {l.weak.length ? (
@@ -58,6 +57,7 @@ export default function AssessmentsScreen() {
       ) : null}
 
       <SectionHeader title="Topic assessments" />
+      <Grid columns={{ compact: 1, medium: 2, expanded: 2 }}>
       {topics.map((t) => {
         const best = Math.max(0, ...l.quizAttempts.filter((a) => a.kind === 'topic' && a.refId === t.id).map((a) => a.percent));
         return (
@@ -74,8 +74,10 @@ export default function AssessmentsScreen() {
           </Card>
         );
       })}
+      </Grid>
 
       <SectionHeader title="Final path assessments" />
+      <Grid columns={{ compact: 1, medium: 2, expanded: 2 }}>
       {paths.map((p) => {
         const pool = pathFinalPool(p.id).length;
         const ready = pool >= PATH_FINAL_MIN;
@@ -93,6 +95,7 @@ export default function AssessmentsScreen() {
           </Card>
         );
       })}
+      </Grid>
 
       <SectionHeader title="History" />
       {history.length ? (

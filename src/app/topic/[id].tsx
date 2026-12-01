@@ -1,13 +1,13 @@
 import React, { useEffect, useState } from 'react';
-import { Pressable, View } from 'react-native';
+import { View } from 'react-native';
 import { Stack as RouterStack, router, useLocalSearchParams } from 'expo-router';
 import { AlertTriangle, BookMarked, Briefcase, CheckCircle2, ChevronDown, ChevronUp, FileText, PenLine, Sparkles, Target } from 'lucide-react-native';
-import { Bullets, Button, Callout, Card, Chip, DataTable, Divider, IconBadge, Row, Screen, SectionHeader, Stack, Text, capitalize, difficultyTone } from '@/components/ui';
+import { Bullets, Button, Callout, Card, Chip, DataTable, Divider, IconBadge, Row, Screen, SectionHeader, SegmentedControl, Stack, Text, capitalize, difficultyTone } from '@/components/ui';
 import { getAssignment, getCase, getPath, getTemplate, getTopic } from '@/content/registry';
 import { topicScores } from '@/engine/progress';
 import { useProgressStore } from '@/store/progressStore';
 import { useTheme } from '@/theme/ThemeProvider';
-import { radius, spacing } from '@/theme/tokens';
+import { spacing } from '@/theme/tokens';
 
 const TABS = ['Learn', 'Apply', 'Interview', 'Assess'] as const;
 type Tab = (typeof TABS)[number];
@@ -42,22 +42,7 @@ export default function TopicScreen() {
         </Row>
       </Stack>
 
-      <View
-        accessibilityRole="tablist"
-        style={{ flexDirection: 'row', backgroundColor: colors.track, borderRadius: radius.sm, padding: 4 }}
-      >
-        {TABS.map((t) => (
-          <Pressable
-            key={t}
-            accessibilityRole="tab"
-            accessibilityState={{ selected: tab === t }}
-            onPress={() => setTab(t)}
-            style={{ flex: 1, paddingVertical: 8, borderRadius: 10, backgroundColor: tab === t ? colors.card : 'transparent', alignItems: 'center' }}
-          >
-            <Text variant="label" tone={tab === t ? 'primary' : 'muted'}>{t}</Text>
-          </Pressable>
-        ))}
-      </View>
+      <SegmentedControl options={TABS} value={tab} onChange={setTab} />
 
       {tab === 'Learn' ? (
         <>

@@ -2,7 +2,7 @@ import React from 'react';
 import { View } from 'react-native';
 import { router } from 'expo-router';
 import { Briefcase, Clock, Lock, MessagesSquare, PlayCircle, Trophy } from 'lucide-react-native';
-import { Button, Callout, Card, Chip, IconBadge, Row, Screen, SectionHeader, Stack, Text, capitalize, difficultyTone } from '@/components/ui';
+import { Button, Callout, Card, Chip, Grid, IconBadge, PageHeader, Row, Screen, SectionHeader, Stack, Text, capitalize, difficultyTone } from '@/components/ui';
 import { CASE_CATALOGUE, capstone, caseStudies, conversations, getCase, getCharacter } from '@/content/registry';
 import { useProgressStore } from '@/store/progressStore';
 import { capstoneUnlock } from '@/features/unlocks';
@@ -20,11 +20,8 @@ export default function SimulationsScreen() {
   };
 
   return (
-    <Screen>
-      <View>
-        <Text variant="title">Simulations</Text>
-        <Text tone="muted">Solve real business problems. Information is revealed only when you investigate — and decisions have consequences.</Text>
-      </View>
+    <Screen width="wide">
+      <PageHeader title="Simulations" subtitle="Solve real business problems. Information is revealed only when you investigate — and decisions have consequences." />
 
       <SectionHeader title="Capstone" />
       <Card tone="soft">
@@ -40,6 +37,7 @@ export default function SimulationsScreen() {
       </Card>
 
       <SectionHeader title="Business case studies" />
+      <Grid columns={{ compact: 1, medium: 2, expanded: 2 }}>
       {CASE_CATALOGUE.map((c) => {
         const cs = c.caseId ? getCase(c.caseId) : undefined;
         const b = c.caseId ? best(c.caseId) : null;
@@ -66,9 +64,11 @@ export default function SimulationsScreen() {
           </Card>
         );
       })}
+      </Grid>
       <Text variant="caption" tone="muted">{caseStudies.length} of {CASE_CATALOGUE.length} case studies are fully interactive in this release.</Text>
 
       <SectionHeader title="Stakeholder & leadership simulator" />
+      <Grid columns={{ compact: 1, medium: 2, expanded: 2 }}>
       {conversations.map((c) => {
         const ch = getCharacter(c.characterId);
         const xs = convResults.filter((r) => r.conversationId === c.id).map((r) => r.overall);
@@ -88,6 +88,7 @@ export default function SimulationsScreen() {
           </Card>
         );
       })}
+      </Grid>
     </Screen>
   );
 }
