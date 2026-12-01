@@ -81,7 +81,7 @@ export const digitalTransformationCase = makeCase({
           opt('c', 'Resistance to change.', 3, { quality: -4 }, 'Overly generic.', 'Not specific enough.'),
           opt('d', 'The CRM is bad; give up.', 1, { trust: -8 }, 'Unhelpful.', 'Misses learning contribution.'),
         ])],
-      { id: 'e2', title: 'Funding tranche review brought forward', body: 'The board asks for adoption evidence two weeks earlier than planned.', effects: { days: -2, trust: -2 } }),
+      { id: 'e2', title: 'Funding tranche review brought forward', body: 'The board asks for adoption evidence two weeks earlier than planned.', effects: { days: 2, trust: -2 } }),
     stage('s3', 'Stage 3 — Design the Response',
       'Sequence system fixes, management action and learning.',
       [

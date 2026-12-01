@@ -10,8 +10,12 @@ import { onboardingTransformationCase } from './onboardingTransformation';
 import { digitalTransformationCase } from './digitalTransformation';
 import { cybersecurityCase } from './cybersecurity';
 import { salesEnablementCase } from './salesEnablement';
+import { callCenterQualityCase } from './callCenterQuality';
+import { globalRolloutCase } from './globalRollout';
+import { technicalSkillsCase } from './technicalSkills';
+import { orgTransformationCase } from './orgTransformation';
 
-export const CASES: CaseInput[] = [customerSupportCase, manufacturingSafetyCase, bankingComplianceCase, healthcareOnboardingCase, softwareTrainingCase, retailSalesCase, leadershipProgramCase, onboardingTransformationCase, digitalTransformationCase, cybersecurityCase, salesEnablementCase];
+export const CASES: CaseInput[] = [customerSupportCase, manufacturingSafetyCase, bankingComplianceCase, healthcareOnboardingCase, softwareTrainingCase, retailSalesCase, leadershipProgramCase, onboardingTransformationCase, digitalTransformationCase, cybersecurityCase, salesEnablementCase, callCenterQualityCase, globalRolloutCase, technicalSkillsCase, orgTransformationCase];
 
 /** All 15 planned case studies. Entries with a caseId are fully interactive. */
 export const CASE_CATALOGUE: CaseCatalogueEntry[] = [
@@ -26,8 +30,8 @@ export const CASE_CATALOGUE: CaseCatalogueEntry[] = [
   { number: 9, title: 'Digital Transformation Training', industry: 'Telecommunications', difficulty: 'advanced', teaser: 'A new CRM went live; adoption is 40% and workarounds are everywhere.', caseId: 'cs-digital-transformation' },
   { number: 10, title: 'Cybersecurity Awareness', industry: 'Financial Services', difficulty: 'intermediate', teaser: 'Phishing click rates remain at 18% after annual training.', caseId: 'cs-cybersecurity' },
   { number: 11, title: 'Sales Enablement', industry: 'IT & Software', difficulty: 'advanced', teaser: 'A new enterprise product launches in 8 weeks; reps cannot articulate its value.', caseId: 'cs-sales-enablement' },
-  { number: 12, title: 'Call Center Quality Improvement', industry: 'Customer Support', difficulty: 'intermediate', teaser: 'QA scores are high but customer complaints keep rising.' },
-  { number: 13, title: 'Global Learning Program Rollout', industry: 'Hospitality', difficulty: 'expert', teaser: 'Roll out a service standard across 40 countries and 12 languages.' },
-  { number: 14, title: 'Technical Skills Development', industry: 'Manufacturing', difficulty: 'advanced', teaser: 'Maintenance technicians must master predictive-maintenance tools.' },
-  { number: 15, title: 'Organization-Wide Learning Transformation', industry: 'Healthcare logistics', difficulty: 'expert', teaser: 'Rebuild L&D from an order-taking function into a performance partner.' },
+  { number: 12, title: 'Call Center Quality Improvement', industry: 'Customer Support', difficulty: 'intermediate', teaser: 'QA scores are high but customer complaints keep rising.', caseId: 'cs-call-center-quality' },
+  { number: 13, title: 'Global Learning Program Rollout', industry: 'Hospitality', difficulty: 'expert', teaser: 'Roll out a service standard across 40 countries and 12 languages.', caseId: 'cs-global-rollout' },
+  { number: 14, title: 'Technical Skills Development', industry: 'Manufacturing', difficulty: 'advanced', teaser: 'Maintenance technicians must master predictive-maintenance tools.', caseId: 'cs-technical-skills' },
+  { number: 15, title: 'Organization-Wide Learning Transformation', industry: 'Healthcare logistics', difficulty: 'expert', teaser: 'Rebuild L&D from an order-taking function into a performance partner.', caseId: 'cs-org-transformation' },
 ];
