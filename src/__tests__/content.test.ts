@@ -109,6 +109,21 @@ describe('content integrity', () => {
   });
 });
 
+describe('curriculum order', () => {
+  it('lists topics in path-then-outline order regardless of registration order', () => {
+    const pos = (id: string) => {
+      for (const p of paths) {
+        const i = p.outline.findIndex((o) => o.topicId === id);
+        if (i >= 0) return p.number * 1000 + i;
+      }
+      return Infinity;
+    };
+    const order = topics.map((t) => pos(t.id));
+    expect(order).toEqual([...order].sort((a, b) => a - b));
+    expect(topics[0].id).toBe('id-what-is-id');
+  });
+});
+
 describe('question bank coverage', () => {
   it('every path has a final-assessment pool large enough for the final exam', () => {
     for (const p of paths) expect(pathFinalPool(p.id).length).toBeGreaterThanOrEqual(PATH_FINAL_MIN);

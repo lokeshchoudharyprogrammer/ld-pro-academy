@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
-import { Alert, TextInput, View } from 'react-native';
+import { Alert, View } from 'react-native';
 import { router } from 'expo-router';
 import { Award, CloudUpload, FileCheck2, Medal, Moon, Plus, Sun, Trash2, X } from 'lucide-react-native';
-import { Button, Callout, Card, Chip, IconBadge, ProgressBar, Row, Screen, SectionHeader, Stack, Stat, Text } from '@/components/ui';
+import { Button, Callout, Card, Chip, Grid, IconBadge, Input, PageHeader, ProgressBar, Row, Screen, SectionHeader, Stack, Stat, Text } from '@/components/ui';
 import { useLearner } from '@/features/useLearner';
 import { achievements } from '@/features/achievements';
 import { useProgressStore } from '@/store/progressStore';
@@ -10,7 +10,7 @@ import { assignments, capstone, getCase, getPath } from '@/content/registry';
 import { LEVELS } from '@/engine/progress';
 import { isCloudConfigured } from '@/services/supabase';
 import { useTheme } from '@/theme/ThemeProvider';
-import { fonts, radius, spacing } from '@/theme/tokens';
+import { spacing } from '@/theme/tokens';
 
 export default function ProfileScreen() {
   const l = useLearner();
@@ -29,39 +29,29 @@ export default function ProfileScreen() {
     ),
   ];
 
-  const input = {
-    borderWidth: 1,
-    borderColor: colors.border,
-    borderRadius: radius.sm,
-    padding: spacing.md,
-    color: colors.text,
-    fontFamily: fonts.regular,
-    backgroundColor: colors.card,
-    flex: 1,
-  } as const;
-
   return (
-    <Screen>
-      <Text variant="title">Profile</Text>
+    <Screen width="wide">
+      <PageHeader title="Profile" subtitle="Your progress, competencies and settings." />
       <Card>
         <Text variant="label" tone="muted">DISPLAY NAME</Text>
         <Row style={{ marginTop: 6 }}>
-          <TextInput accessibilityLabel="Display name" value={name} onChangeText={setName} placeholder="Your name" placeholderTextColor={colors.textMuted} style={input} onBlur={() => store.updateSettings({ displayName: name.trim() })} />
+          <Input accessibilityLabel="Display name" value={name} onChangeText={setName} placeholder="Your name" style={{ flex: 1 }} onBlur={() => store.updateSettings({ displayName: name.trim() })} />
         </Row>
       </Card>
 
       <SectionHeader title="Learning statistics" />
-      <Row gap={spacing.sm} style={{ flexWrap: 'wrap' }}>
+      <Grid columns={{ compact: 2, medium: 3, expanded: 6 }}>
         <Stat label="Topics passed" value={`${l.overall.completed}/${l.overall.authored}`} />
         <Stat label="Avg score" value={l.avgScore !== null ? `${l.avgScore}%` : '—'} />
         <Stat label="Assignments" value={`${l.submitted}/${assignments.length}`} />
         <Stat label="Case studies" value={String(l.casesCompleted)} hint={l.bestSim !== null ? `Best ${l.bestSim}%` : undefined} />
         <Stat label="Conversations" value={String(l.conversationResults.length)} />
         <Stat label="Streak" value={`${l.streak}d`} />
-      </Row>
+      </Grid>
 
       <SectionHeader title="Competency levels" />
       <Callout tone="note">Expert level requires practical evidence: an assignment AND a simulation scored 80%+, not just quiz scores.</Callout>
+      <Grid columns={{ compact: 1, medium: 2, expanded: 2 }}>
       {l.competencies.map((c) => (
         <Card key={c.id}>
           <Row style={{ justifyContent: 'space-between' }}>
@@ -79,6 +69,7 @@ export default function ProfileScreen() {
           <Text variant="bodySmall" style={{ marginTop: 4 }}>{c.nextStep}</Text>
         </Card>
       ))}
+      </Grid>
 
       <SectionHeader title="Learning path completion" />
       <Card>
@@ -125,7 +116,7 @@ export default function ProfileScreen() {
             </Row>
           ))}
           <Row>
-            <TextInput accessibilityLabel="New goal" value={goal} onChangeText={setGoal} placeholder="e.g. Lead my first TNA by March" placeholderTextColor={colors.textMuted} style={input} />
+            <Input accessibilityLabel="New goal" value={goal} onChangeText={setGoal} placeholder="e.g. Lead my first TNA by March" style={{ flex: 1 }} />
             <Button label="Add" icon={Plus} size="sm" disabled={!goal.trim()} onPress={() => { store.updateSettings({ goals: [...store.settings.goals, goal.trim()] }); setGoal(''); }} />
           </Row>
         </Stack>

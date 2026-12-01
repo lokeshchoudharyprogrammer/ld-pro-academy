@@ -10,9 +10,9 @@ export const palette = {
   green100: '#DCFCE7', // light green
   green50: '#F0FDF4',
   white: '#FFFFFF',
-  grey50: '#F8FAF9',
+  grey50: '#FAFAFA',
   grey100: '#F3F4F6',
-  grey200: '#E5E7EB',
+  grey200: '#E8EAED',
   grey400: '#9CA3AF',
   grey500: '#6B7280',
   grey700: '#374151',
@@ -35,6 +35,12 @@ export interface ThemeColors {
   primary: string;
   primaryDark: string;
   primarySoft: string;
+  /** Very light green for large surfaces (soft cards); primarySoft is for small badges and chips. */
+  primaryTint: string;
+  /** Hairline border for tinted surfaces. */
+  primaryBorder: string;
+  /** Pressed / hover surface for interactive cards. */
+  surfaceHover: string;
   onPrimary: string;
   background: string;
   backgroundAlt: string;
@@ -42,6 +48,8 @@ export interface ThemeColors {
   text: string;
   textMuted: string;
   border: string;
+  /** Border for hover / focus emphasis. */
+  borderStrong: string;
   success: string;
   successSoft: string;
   warning: string;
@@ -57,6 +65,9 @@ export const lightColors: ThemeColors = {
   primary: palette.green600,
   primaryDark: palette.green700,
   primarySoft: palette.green100,
+  primaryTint: palette.green50,
+  primaryBorder: '#BBF7D0',
+  surfaceHover: palette.grey50,
   onPrimary: palette.white,
   background: palette.white,
   backgroundAlt: palette.grey50,
@@ -64,6 +75,7 @@ export const lightColors: ThemeColors = {
   text: palette.grey800,
   textMuted: palette.grey500,
   border: palette.grey200,
+  borderStrong: '#CBD0D6',
   success: palette.green600,
   successSoft: palette.green100,
   warning: palette.amber600,
@@ -80,6 +92,9 @@ export const darkColors: ThemeColors = {
   primary: '#22A04F',
   primaryDark: '#15803D',
   primarySoft: '#1B3A26',
+  primaryTint: '#16241B',
+  primaryBorder: '#24472F',
+  surfaceHover: '#252A31',
   onPrimary: palette.white,
   background: palette.charcoal,
   backgroundAlt: '#121417',
@@ -87,6 +102,7 @@ export const darkColors: ThemeColors = {
   text: '#E5E7EB',
   textMuted: palette.grey400,
   border: palette.charcoal3,
+  borderStrong: '#434B55',
   success: '#22A04F',
   successSoft: '#1B3A26',
   warning: '#D97706',
@@ -98,9 +114,9 @@ export const darkColors: ThemeColors = {
   track: palette.charcoal3,
 };
 
-export const spacing = { xxs: 2, xs: 4, sm: 8, md: 12, lg: 16, xl: 20, xxl: 24, xxxl: 32 } as const;
+export const spacing = { xxs: 2, xs: 4, sm: 8, md: 12, lg: 16, xl: 20, xxl: 24, xxxl: 32, huge: 48 } as const;
 
-export const radius = { sm: 12, md: 14, lg: 16, xl: 20, pill: 999 } as const;
+export const radius = { sm: 8, md: 10, lg: 12, xl: 16, pill: 999 } as const;
 
 export const fonts = {
   regular: 'Inter_400Regular',
@@ -110,14 +126,14 @@ export const fonts = {
 } as const;
 
 export const typeScale = {
-  display: { fontSize: 28, lineHeight: 34, fontFamily: fonts.bold },
-  title: { fontSize: 22, lineHeight: 28, fontFamily: fonts.bold },
-  heading: { fontSize: 18, lineHeight: 24, fontFamily: fonts.semibold },
-  subheading: { fontSize: 15, lineHeight: 21, fontFamily: fonts.semibold },
+  display: { fontSize: 28, lineHeight: 34, fontFamily: fonts.bold, letterSpacing: -0.6 },
+  title: { fontSize: 22, lineHeight: 28, fontFamily: fonts.bold, letterSpacing: -0.4 },
+  heading: { fontSize: 17, lineHeight: 24, fontFamily: fonts.semibold, letterSpacing: -0.2 },
+  subheading: { fontSize: 15, lineHeight: 21, fontFamily: fonts.semibold, letterSpacing: -0.1 },
   body: { fontSize: 15, lineHeight: 23, fontFamily: fonts.regular },
   bodySmall: { fontSize: 13, lineHeight: 19, fontFamily: fonts.regular },
-  label: { fontSize: 12, lineHeight: 16, fontFamily: fonts.medium },
-  caption: { fontSize: 11, lineHeight: 14, fontFamily: fonts.medium },
+  label: { fontSize: 12, lineHeight: 16, fontFamily: fonts.medium, letterSpacing: 0.1 },
+  caption: { fontSize: 11, lineHeight: 14, fontFamily: fonts.medium, letterSpacing: 0.4 },
 } as const;
 
 export type TypeVariant = keyof typeof typeScale;
