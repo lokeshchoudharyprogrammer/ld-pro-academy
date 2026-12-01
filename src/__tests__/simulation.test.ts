@@ -84,3 +84,28 @@ describe('simulation engine', () => {
     }
   });
 });
+
+describe('all authored case studies', () => {
+  const all = caseStudies;
+
+  it('has all 15 case studies interactive and in catalogue order', () => {
+    expect(all.map((c) => c.number)).toEqual(Array.from({ length: 15 }, (_, i) => i + 1));
+  });
+
+  it.each(all.map((c) => [c.id, c] as const))('%s: best play clearly beats worst play and every stage is completable', (_id, c) => {
+    const best = scoreSim(c, play(c, 'best', true));
+    const worst = scoreSim(c, play(c, 'worst', false));
+    expect(best.overall).toBeGreaterThan(worst.overall + 25);
+    expect(best.overall).toBeGreaterThanOrEqual(75);
+  });
+
+  it.each(all.map((c) => [c.id, c] as const))('%s: a unique best option (score >= 9) per decision and a requires-free option exists', (_id, c) => {
+    for (const st of c.stages)
+      for (const d of st.decisions) {
+        const top = Math.max(...d.options.map((o) => o.score));
+        expect(top).toBeGreaterThanOrEqual(9);
+        expect(d.options.filter((o) => o.score === top)).toHaveLength(1);
+        expect(d.options.some((o) => !o.requires)).toBe(true);
+      }
+  });
+});

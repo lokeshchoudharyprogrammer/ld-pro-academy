@@ -1,0 +1,18 @@
+import { mc, multi, tf, fill, order, match, dec } from '../../topics/qb';
+const C = 'business-analysis' as const;
+export const p11Finals = [
+  mc('pf11-1', 'beginner', C, 'A consultant differs from an order-taker mainly by…', ['Charging more', 'Exploring the problem behind the request', 'Building faster', 'Avoiding stakeholders'], 1, 'Consultants diagnose.'),
+  tf('pf11-2', 'beginner', C, 'A good recommendation may include non-training actions.', true, 'Recommend what fixes the problem.'),
+  mc('pf11-3', 'intermediate', C, 'Which is a contracting question?', ['What font?', 'Who decides, and what if evidence points elsewhere?', 'How many slides?', 'What colour?'], 1, 'Contracting agrees roles and decisions.'),
+  order('pf11-4', 'intermediate', C, 'Order the consulting cycle.', ['Contract', 'Discover', 'Diagnose', 'Recommend', 'Implement and review'], 'Contract before analysis; diagnosis and recommendation follow, then implementation and review.'),
+  match('pf11-5', 'intermediate', C, 'Match approach to type.', [['Builds what is asked', 'Order-taker'], ['Explores the result needed', 'Consultant'], ['Measures completion only', 'Order-taker'], ['Offers options with evidence', 'Consultant']], 'Order-takers build what is requested; consultants explore the result and offer options.'),
+  fill('pf11-6', 'intermediate', C, '"Flawless Consulting" was written by Peter ______.', ['Block'], 'Peter Block wrote "Flawless Consulting", a classic framework for contracting and discovery.'),
+  dec('pf11-7', 'decision', 'advanced', C, 'A VP demands a course, but data shows a policy conflict drives the problem.', 'Best first step?', ['Build it', 'Show the data privately, explain what training can and cannot affect and offer options', 'Refuse', 'Escalate publicly'], 1, 'Use their data and offer a path.'),
+  mc('pf11-8', 'advanced', C, 'A stakeholder resists your findings. Best response?', ['Repeat louder', 'Name the concern, listen and ask what evidence would convince them', 'Withdraw', 'Go around'], 1, 'Resistance hides concerns.'),
+  multi('pf11-9', 'intermediate', C, 'Which TWO belong in a recommendation?', ['Options with costs and expected results', 'A non-training action with an owner', 'A theory lecture', 'A long appendix only'], [0, 1], 'A decision-ready recommendation gives costed options and owners for any non-training actions.'),
+  dec('pf11-10', 'case', 'advanced', C, 'The sponsor announced a course launch date your analysis says will not help.', 'What do you do?', ['Stay silent', 'Raise the evidence promptly with options to adjust scope or add enabling fixes', 'Build quietly', 'Resign'], 1, 'Raise the evidence early, with options, instead of staying silent or building something that will not help.'),
+  tf('pf11-11', 'intermediate', C, 'Performance consulting focuses on gaps and their causes.', true, 'It goes beyond training requests.'),
+  dec('pf11-12', 'document-review', 'advanced', C, 'A proposal opens with six slides of design theory.', 'What would improve it?', ['More theory', 'Open with the business result, evidence and options', 'Remove numbers', 'Add jokes'], 1, 'Executives want the business result, evidence and options first, not a tour of theory.'),
+  mc('pf11-13', 'intermediate', C, 'Which first question reframes a training request?', ['How long should it be?', 'What result do you need to change?', 'Which tool?', 'Which vendor?'], 1, 'Move from solution to result.'),
+  mc('pf11-14', 'advanced', C, 'Which strengthens credibility with executives most?', ['Jargon', 'Following up on outcomes after delivery', 'Long reports', 'Avoiding bad news'], 1, 'Results build trust.'),
+];

@@ -1,0 +1,18 @@
+import { mc, multi, tf, fill, order, match, dec } from '../../topics/qb';
+const C = 'action-mapping' as const;
+export const p3Finals = [
+  mc('pf3-1', 'beginner', C, 'What is the first question in action mapping?', ['What should the course cover?', 'What measurable business result must change?', 'Which tool will we use?', 'How long should it be?'], 1, 'Action mapping starts from a measurable business goal, not from content or tools.'),
+  mc('pf3-2', 'intermediate', C, 'Which statement is a business goal rather than a learning outcome?', ['Learners will understand the policy', 'Reduce refund errors from 7% to 3% by September', 'Complete the module', 'Rate the course 4.5/5'], 1, 'A goal has a measure, baseline, target and date.'),
+  tf('pf3-3', 'beginner', C, 'An action map can conclude that no training is needed for part of the problem.', true, 'Barriers in tools, process or incentives need other fixes.'),
+  mc('pf3-4', 'intermediate', C, 'Which action is observable?', ['Appreciate the policy', 'Ask the customer to confirm identity before discussing the account', 'Be aware of risk', 'Know the process'], 1, 'A camera could record asking for confirmation.'),
+  order('pf3-5', 'beginner', C, 'Order the action-mapping steps.', ['Goal', 'Actions', 'Practice', 'Information'], 'Goal, actions, practice, then the minimum information.'),
+  mc('pf3-6', 'intermediate', C, 'Staff know the process but skip a step because the system makes it slow. The best response is…', ['A longer course', 'Flag the tool issue to its owner and consider a shortcut job aid', 'A quiz', 'Disciplinary action'], 1, 'A tool barrier is not fixed by training.'),
+  mc('pf3-7', 'intermediate', C, 'Feedback in a practice activity is most useful when it…', ['Says "wrong"', 'Shows the consequence of the choice and the expert reasoning', 'Is delayed a week', 'Is hidden'], 1, 'Consequences build judgement.'),
+  multi('pf3-8', 'intermediate', C, 'Which TWO are good sources of realistic scenario material?', ['Real incidents from needs analysis', 'Expert interviews about hard cases', 'Invented extreme cases only', 'Policy glossaries'], [0, 1], 'Real cases make scenarios credible.'),
+  match('pf3-9', 'intermediate', C, 'Match barrier to response.', [['Skill gap', 'Practice with feedback'], ['Slow tool', 'System fix'], ['Conflicting targets', 'Management change'], ['Rarely used detail', 'Job aid']], 'Match the response to the barrier.'),
+  mc('pf3-10', 'advanced', C, 'A map has 35 actions and an 8-week deadline. What do you do?', ['Cover all 35', 'Prioritise the few actions with the greatest effect on the goal', 'Drop the goal', 'Add more time'], 1, 'Prioritise by impact on the goal.'),
+  dec('pf3-11', 'decision', 'advanced', C, 'A director insists on a long course "to be safe". Your map shows two skill gaps.', 'What is the best response?', ['Comply silently', 'Show the map, propose targeted practice for the two gaps and record the agreed success measure', 'Refuse', 'Escalate'], 1, 'Be transparent and agree measures.'),
+  tf('pf3-12', 'intermediate', C, 'Spacing practice over time tends to improve retention.', true, 'The spacing effect is well established.'),
+  fill('pf3-13', 'beginner', C, 'Action mapping was developed by Cathy ______.', ['Moore'], 'Cathy Moore described it in Map It.'),
+  dec('pf3-14', 'document-review', 'advanced', C, 'Map: Goal "Raise awareness of safety." Action "Understand hazards." Practice "Quiz." What is the main flaw?', 'Choose the best answer.', ['Too short', 'The goal and action are not measurable or observable', 'Too many actions', 'Fine'], 1, 'Replace awareness with a measurable result and observable behaviour.'),
+];
