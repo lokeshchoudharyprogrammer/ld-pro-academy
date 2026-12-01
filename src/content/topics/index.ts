@@ -6,6 +6,22 @@ import { smartObjectives } from './p1/smart-objectives';
 import { whatIsTna } from './p2/tna';
 import { performanceGap } from './p2/tna';
 import { rootCause, stakeholderInterviews } from './p2/rootcause-interviews';
+import { businessNeeds } from './p2/business-needs';
+import { organizationalAnalysis } from './p2/organizational-analysis';
+import { taskAnalysis } from './p2/task-analysis';
+import { personAnalysis } from './p2/person-analysis';
+import { knowledgeVsSkill } from './p2/knowledge-vs-skill';
+import { environmentalBarriers } from './p2/environmental-barriers';
+import { performanceConsulting } from './p2/performance-consulting';
+import { employeeSurveys } from './p2/employee-surveys';
+import { focusGroups } from './p2/focus-groups';
+import { observation } from './p2/observation';
+import { documentAnalysis } from './p2/document-analysis';
+import { competencyMapping } from './p2/competency-mapping';
+import { skillGapAssessment } from './p2/skill-gap-assessment';
+import { tnaReport } from './p2/tna-report';
+import { prioritizing } from './p2/prioritizing';
+import { businessOutcomes } from './p2/business-outcomes';
 import { amIntroduction } from './p3/am-introduction';
 import { amPracticeActivities } from './p3/am-practice-activities';
 import { sdBlendedLearning } from './p4/sd-blended-learning';
@@ -61,9 +77,25 @@ export const TOPICS: TopicInput[] = [
   blooms,
   smartObjectives,
   whatIsTna,
+  businessNeeds,
+  organizationalAnalysis,
+  taskAnalysis,
+  personAnalysis,
   performanceGap,
   rootCause,
+  knowledgeVsSkill,
+  environmentalBarriers,
+  performanceConsulting,
   stakeholderInterviews,
+  employeeSurveys,
+  focusGroups,
+  observation,
+  documentAnalysis,
+  competencyMapping,
+  skillGapAssessment,
+  tnaReport,
+  prioritizing,
+  businessOutcomes,
   amIntroduction,
   amPracticeActivities,
   sdBlendedLearning,
