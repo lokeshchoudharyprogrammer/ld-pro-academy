@@ -23,7 +23,15 @@ import { tnaReport } from './p2/tna-report';
 import { prioritizing } from './p2/prioritizing';
 import { businessOutcomes } from './p2/business-outcomes';
 import { amIntroduction } from './p3/am-introduction';
+import { amBusinessGoals } from './p3/am-business-goals';
+import { amBusinessOutcomes } from './p3/am-business-outcomes';
+import { amBehaviors } from './p3/am-behaviors';
+import { amReasonsBehindBehavior } from './p3/am-reasons-behind-behavior';
 import { amPracticeActivities } from './p3/am-practice-activities';
+import { amNecessaryInformation } from './p3/am-necessary-information';
+import { amEliminatingContent } from './p3/am-eliminating-content';
+import { amMappingActions } from './p3/am-mapping-actions';
+import { amMeasuringBehavior } from './p3/am-measuring-behavior';
 import { sdBlendedLearning } from './p4/sd-blended-learning';
 import { sdScenarioBased } from './p4/sd-scenario-based';
 import { modJobAids } from './p5/mod-job-aids';
@@ -97,7 +105,15 @@ export const TOPICS: TopicInput[] = [
   prioritizing,
   businessOutcomes,
   amIntroduction,
+  amBusinessGoals,
+  amBusinessOutcomes,
+  amBehaviors,
+  amReasonsBehindBehavior,
   amPracticeActivities,
+  amNecessaryInformation,
+  amEliminatingContent,
+  amMappingActions,
+  amMeasuringBehavior,
   sdBlendedLearning,
   sdScenarioBased,
   modJobAids,
