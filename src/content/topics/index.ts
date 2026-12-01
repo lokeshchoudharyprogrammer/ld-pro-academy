@@ -32,8 +32,26 @@ import { amNecessaryInformation } from './p3/am-necessary-information';
 import { amEliminatingContent } from './p3/am-eliminating-content';
 import { amMappingActions } from './p3/am-mapping-actions';
 import { amMeasuringBehavior } from './p3/am-measuring-behavior';
+import { sdLearningStrategy } from './p4/sd-learning-strategy';
+import { sdSolutionArchitecture } from './p4/sd-solution-architecture';
+import { sdCurriculumDesign } from './p4/sd-curriculum-design';
+import { sdCourseDesign } from './p4/sd-course-design';
+import { sdInstructionalStrategy } from './p4/sd-instructional-strategy';
+import { sdContentStrategy } from './p4/sd-content-strategy';
+import { sdLearningJourney } from './p4/sd-learning-journey';
+import { sdLxd } from './p4/sd-lxd';
+import { sdMicrolearning } from './p4/sd-microlearning';
 import { sdBlendedLearning } from './p4/sd-blended-learning';
+import { sdSocialLearning } from './p4/sd-social-learning';
+import { sdExperientialLearning } from './p4/sd-experiential-learning';
 import { sdScenarioBased } from './p4/sd-scenario-based';
+import { sdSimulationBased } from './p4/sd-simulation-based';
+import { sdGamification } from './p4/sd-gamification';
+import { sdAdaptiveLearning } from './p4/sd-adaptive-learning';
+import { sdMobileLearning } from './p4/sd-mobile-learning';
+import { sdVilt } from './p4/sd-vilt';
+import { sdIlt } from './p4/sd-ilt';
+import { sdSelfPaced } from './p4/sd-self-paced';
 import { modJobAids } from './p5/mod-job-aids';
 import { modScormXapi } from './p5/mod-scorm-xapi';
 import { docIdd } from './p6/doc-idd';
@@ -114,8 +132,26 @@ export const TOPICS: TopicInput[] = [
   amEliminatingContent,
   amMappingActions,
   amMeasuringBehavior,
+  sdLearningStrategy,
+  sdSolutionArchitecture,
+  sdCurriculumDesign,
+  sdCourseDesign,
+  sdInstructionalStrategy,
+  sdContentStrategy,
+  sdLearningJourney,
+  sdLxd,
+  sdMicrolearning,
   sdBlendedLearning,
+  sdSocialLearning,
+  sdExperientialLearning,
   sdScenarioBased,
+  sdSimulationBased,
+  sdGamification,
+  sdAdaptiveLearning,
+  sdMobileLearning,
+  sdVilt,
+  sdIlt,
+  sdSelfPaced,
   modJobAids,
   modScormXapi,
   docIdd,
